@@ -93,9 +93,8 @@ section{padding:56px 0}
 .gallery{display:grid;gap:14px;grid-template-columns:repeat(2,1fr)}
 @media (min-width:860px){.gallery{grid-template-columns:repeat(4,1fr)}}
 .gallery figure{margin:0}
-.gallery.gallery-pair{grid-template-columns:repeat(2,minmax(0,1fr));max-width:860px}
-.gallery.gallery-pair img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
-@media (max-width:479px){.gallery.gallery-pair{grid-template-columns:1fr}}
+.rescue-photo{margin:0;width:100%;max-width:540px;justify-self:center}
+.rescue-photo img{width:100%;height:auto}
 
 .ticks,.crosses{list-style:none;padding:0;margin:0}
 .ticks li,.crosses li{padding:8px 0 8px 34px;position:relative;border-bottom:1px solid var(--line)}
