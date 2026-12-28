@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jaco790613-cpu.github.io/d-bee-removals/sitemap.xml
